@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="topPanelBg" type="id" />
+    <item name="txtName" type="id" />
+    <item name="txtExit" type="id" />
+    <item name="card1" type="id" />
+    <item name="card1Bg" type="id" />
+    <item name="txtTime1" type="id" />
+    <item name="card2" type="id" />
+    <item name="card2Bg" type="id" />
+    <item name="txtTime2" type="id" />
+    <item name="card3" type="id" />
+    <item name="card3Bg" type="id" />
+    <item name="txtTime3" type="id" />
+    <item name="card4" type="id" />
+    <item name="card4Bg" type="id" />
+    <item name="txtTime4" type="id" />
+</resources>

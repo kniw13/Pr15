@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Imitation</string>
+    <string name="Hello">Привет</string>
+    <string name="Nasl">Наслаждайся отборочными</string>
+    <string name="Vnimatelnee">Будь внимательнее</string>
+    <string name="Horosho">Делай хорошо</string>
+    <string name="Voiti">Войти в аккаунт</string>
+    <string name="Sign">Sign in</string>
+    <string name="Profile">Профиль</string>
+    <string name="R_text">Register</string>
+    <string name="email">Email</string>
+    <string name="Password">Пароль</string>
+    <string name="Registr">Еще нет аккаунта?Зарегистрируйтесь!</string>
+    <string name="Vozvrash"> С возвращением, Эмиль!</string>
+    <string name="Segidnya"> Каким ты себя ощущаешь сегодня?</string>
+    <string name="Spokoistvee"> Спокойным</string>
+    <string name="Rasslab"> Расслабленным</string>
+    <string name="Sosredo"> Сосредоточеным</string>
+    <string name="Vzvolnovno"> Взволнованным</string>
+    <string name="ne_Znayu">Не знаю</string>
+    <string name="Zagolovok">Заголовок блока</string>
+    <string name="Opisanie">Кратенькое описание блока\nс двумя строчками</string>
+    <string name="podrobnee">подробнее</string>
+    <string name="V1">11:00</string>
+    <string name="V2">15:55</string>
+    <string name="V3">19:11</string>
+    <string name="V4">11:11</string>
+    <string name="Emil">Эмиль</string>
+    <string name="exit">exit</string>
+</resources>
